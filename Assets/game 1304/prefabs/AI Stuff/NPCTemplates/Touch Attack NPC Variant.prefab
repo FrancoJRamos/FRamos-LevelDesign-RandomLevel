@@ -5,6 +5,7 @@ PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Modification:
+    serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 4039866598537964392, guid: 3aa21e2b23cc3534996c19d7f88d4922,
@@ -82,5 +83,33 @@ PrefabInstance:
       propertyPath: attitudeTowardsPlayer
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 4145479705146043794, guid: 3aa21e2b23cc3534996c19d7f88d4922,
+        type: 3}
+      propertyPath: damageEvents.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4145479705146043794, guid: 3aa21e2b23cc3534996c19d7f88d4922,
+        type: 3}
+      propertyPath: damageTypeMultipliers.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4145479705146043794, guid: 3aa21e2b23cc3534996c19d7f88d4922,
+        type: 3}
+      propertyPath: damageEvents.Array.data[0].filterByDamageType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4145479705146043794, guid: 3aa21e2b23cc3534996c19d7f88d4922,
+        type: 3}
+      propertyPath: damageEvents.Array.data[0].comparisonForThreshold
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4145479705146043794, guid: 3aa21e2b23cc3534996c19d7f88d4922,
+        type: 3}
+      propertyPath: damageEvents.Array.data[0].eventsToSend.Array.size
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 3aa21e2b23cc3534996c19d7f88d4922, type: 3}
