@@ -6,6 +6,6 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/game 1304/scenes/BasicMetricsTest.unity
-    guid: a9cc1029c1f67584b85319132dd61907
+    path: Assets/FRamos_Assets/Scenes/FRamos_RandomLevel.unity
+    guid: e15424a22a99bf34399992f931dd012f
   m_configObjects: {}
