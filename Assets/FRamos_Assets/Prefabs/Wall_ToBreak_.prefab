@@ -302,7 +302,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 12080a55813ff3f4a8d831b84ff24514, type: 2}
+  - {fileID: 2100000, guid: a7a0a818d9ef113488e58412f987a781, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -366,7 +366,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c2ff18d934ef84f41868d029d37aa2f2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  brokenVersionPrefab: {fileID: 8507324015950074049, guid: fccf7f80abaf2b74f8bb1aa89ef8af98,
+  brokenVersionPrefab: {fileID: 8507324015950074049, guid: 62fdae2d7975e3146b9af5824a061faf,
     type: 3}
   brokenSpawnOffset: {x: 0, y: 0, z: 0}
   overrideMinForceForBrokenMesh: {x: 0, y: 5, z: 100}
